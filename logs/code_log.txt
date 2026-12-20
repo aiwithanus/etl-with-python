@@ -1,0 +1,9 @@
+2026-12-20 10:52:06.715057: Preliminaries complete. Initiating ETL process
+2026-12-20 10:53:27.551334: Preliminaries complete. Initiating ETL process
+2026-12-20 10:53:30.276464: Data extraction complete. Initiating Transformation process
+2026-12-20 10:53:30.569242: Data transformation complete. Initiating Loading process
+2026-12-20 10:53:30.582845: Data saved to CSV file
+2026-12-20 10:53:30.602587: Data loaded to Database as a table, Executing queries
+2026-12-20 10:53:30.605579: Process Complete
+2026-12-20 10:53:30.621604: Process Complete
+2026-12-20 10:53:30.626101: Process Complete
